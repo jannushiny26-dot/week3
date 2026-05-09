@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>login form</title>
+        <style>
+            body
+            {
+                margin:0;/*remove white space*/
+                height:100vh;/*full screen*/
+                display:flex;
+                justify-content: center ;/*l->r*/
+                align-items:center;
+                /*background-color: aquamarine;*/
+            }
+            .form-box{
+                width:300px;
+                padding:20px;
+                border:2px;
+                background-color: white;
+                border-radius: 8px;
+            }
+            input{
+                width:100%;
+                margin:0;
+                padding:10px;
+                border:1px;
+                border-radius: 5px;
+            }
+            input:focus{
+                border-color: aqua;
+                outline:none;
+            }
+            button
+            {
+                width:100%;
+                padding:10px;
+                border:none;
+                background-color: blue;
+                color:white;/*text color*/
+                border-radius: 5px;
+            }
+            button:hover/*whn the mouse move on to the button */
+            {
+            background-color: black;
+            }
+        </style>
+    </head>
+    <body>
+        <div class:"form-box">
+            <h2>Login</h2>
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+            <button>Login</button>
+        </div>
+    </body>
+</html>

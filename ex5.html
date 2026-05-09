@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS POSTIONING</title>
+        <style>
+            .box{
+                width:150px;
+                height:100px;
+                color:grey;
+                text-align:center;
+                line-height:100px;
+                margin:20px;
+            }
+            .static
+            {
+                background-color: blue;
+                position:static;
+            }
+            .relative
+            {
+                background-color:purple;
+                position:relative;
+                top:20px;
+                left:40px;
+            }
+            .absolute
+            {
+                background-color:green;
+                position:absolute;
+                top:50px;
+                right:50px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box static">Static</div>
+        <div class="box relative">Relative</div>
+        <div class="box absolute">Absolute</div>
+    </body>
+</html>
